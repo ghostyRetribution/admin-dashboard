@@ -16,13 +16,11 @@ body {
 }
 
 main {
+	background-color: rgb(226, 241, 255);
 	display: grid;
+	grid-area: main; 
 	grid-template-columns: 2fr 1fr;
 }
-
-header { grid-area: header; }
-main   { grid-area: main; }
-nav  { grid-area: sidebar; }
 
 aside {
 	background-color: rgb(45, 100, 237);
@@ -32,6 +30,7 @@ aside {
 nav {
 	background-color: rgb(45, 100, 237);
 	color: white;
+	grid-area: sidebar;
 }
 
 nav div {
@@ -40,7 +39,20 @@ nav div {
 }
 
 header {
-	background-color: gray;
+	grid-area: header; 
+}
+
+header div div div {
+	background-color: rgb(226, 241, 255);
+	height: 20px;
+	width: 40%;
+	border-radius: 20px;
+}
+
+header div div {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
 }
 
 article div{
