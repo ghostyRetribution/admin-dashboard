@@ -1,0 +1,45 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	display: grid;
+	grid-template-areas: 
+	"sidebar header"
+	"sidebar main";
+	height: 100vh;
+}
+
+main {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+}
+
+header { grid-area: header; }
+main   { grid-area: main; }
+aside  { grid-area: sidebar; }
+
+aside {
+	background-color: rgb(45, 100, 237);
+	color: white;
+}
+
+nav {
+	background-color: rgb(45, 100, 237);
+	color: white;
+}
+
+header {
+	background-color: gray;
+}
+
+article {
+	display: grid;
+	gap: 15px;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.card {
+	background-color: brown;
+}
