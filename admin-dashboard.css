@@ -21,7 +21,9 @@ main {
 	grid-area: main; 
 	grid-template-columns: 2fr 1fr;
 	gap: 20px;
-	padding-top: 30px;
+	/* padding-top: 30px; */
+	align-items: start;
+	margin-top: -94px;
 }
 
 main article,
@@ -30,8 +32,31 @@ main aside {
 }
 
 aside {
-	background-color: rgb(31, 172, 219);
-	color: white;
+	display: grid;
+	align-items: center;
+	grid-template-rows: repeat(auto-fit, 1fr);
+	gap: 10px;
+}
+
+/* aside div{
+	background-color: white;
+
+} */
+
+aside #upper-section,
+aside #bottom-section {
+	padding: 15px;
+	width: 420px;
+	border-radius: 22px;
+	background-color: white;
+}
+
+aside div div {
+	margin-left: 20px;
+}
+
+aside div p {
+	color: rgb(160, 159, 159);
 }
 
 nav {
@@ -48,6 +73,7 @@ nav div {
 header {
 	grid-area: header; 
 	box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+	max-height: 22vh;
 	padding-bottom: 12px;
 	z-index: 10;
 }
@@ -125,6 +151,11 @@ article div{
 	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 
+article h2 {
+	margin-top: -20px;
+	margin-bottom: 20px;
+}
+
 nav ul {
 	list-style-type: none;
 }
@@ -156,7 +187,6 @@ nav div {
 .card p {
 	color: rgb(160, 159, 159);
 	width: 220px;
-	
 }
 
 .card p,
@@ -174,8 +204,11 @@ nav div {
 	align-items: center;
 	justify-content: center;
 	flex-direction: column;
+	box-shadow: 0 6px 6px rgba(0, 0, 0, 0.1);
 }
 
-footer {
-	height: 40px;
+.card div {
+	display: flex;
+	align-self: flex-end;
+	margin-right: 18px;
 }
