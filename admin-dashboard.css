@@ -16,7 +16,7 @@ body {
 }
 
 main {
-	background-color: rgb(226, 241, 255);
+	background-color: rgb(209, 223, 236);
 	display: grid;
 	grid-area: main; 
 	grid-template-columns: 2fr 1fr;
@@ -42,17 +42,39 @@ header {
 	grid-area: header; 
 }
 
-header div div div {
-	background-color: rgb(226, 241, 255);
-	height: 20px;
-	width: 40%;
-	border-radius: 20px;
+header #upper-section #search-section {
+	display: flex;
+	margin-left: 60px;
 }
 
-header div div {
+header #upper-section #search-section div {
+	height: 40px;
+	width: 900px;
+	border-radius: 20px;
+	background-color: rgb(209, 223, 236);
+	margin-left: 30px;
+}
+
+header #upper-section #profile-section {
+	display: flex;
+	width: 500px;
+	align-items: center;
+	justify-content: center;
+} 
+
+header #upper-section #profile-section img {
+	margin-left: 20px;
+	margin-right: 20px;
+}
+
+header #upper-section {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
+}
+
+header #upper-section {
+	margin-top: 30px;
 }
 
 article div{
