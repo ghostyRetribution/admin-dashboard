@@ -76,7 +76,6 @@ header {
 header #upper-section {
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
 	width: 100%;
 	margin-top: 10px;
 }
@@ -129,10 +128,9 @@ header #bottom-section button {
 
 header #bottom-section #left-section {
 	display: grid;
-	grid-template-columns: 150px auto;
+	grid-template-columns: 150px 340px;
 	align-items: center;
 	margin-left: 60px;
-	flex: 1;
 }
 
 header #bottom-section #right-section {
@@ -155,7 +153,7 @@ article {
 article div{
 	display: grid;
 	gap: 15px;
-	grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
 }
 
 article h2 {
@@ -172,7 +170,8 @@ aside {
 aside #upper-section,
 aside #bottom-section {
 	padding: 15px;
-	width: 420px;
+	/* width: 420px; */
+	width: 350px;
 	border-radius: 22px;
 	background-color: white;
 }
@@ -185,20 +184,9 @@ aside div p {
 	color: rgb(160, 159, 159);
 }
 
-.card p {
-	color: rgb(160, 159, 159);
-	width: 220px;
-}
-
-.card p,
-.card h3 {
-	margin-left: 20px;
-	align-self: start;
-}
-
 .card {
 	background-color: white;
-	height: auto;
+	height: 180px;
 	border-radius: 8px;
 	border-left: 8px solid rgb(255, 187, 0);
 	display: flex;
@@ -206,6 +194,17 @@ aside div p {
 	justify-content: center;
 	flex-direction: column;
 	box-shadow: 0 6px 6px rgba(0, 0, 0, 0.1);
+	padding: 10px 0px 10px 8px;
+}
+
+.card p {
+	color: rgb(160, 159, 159);
+}
+
+.card p,
+.card h3 {
+	margin-left: 20px;
+	align-self: start;
 }
 
 .card div {
