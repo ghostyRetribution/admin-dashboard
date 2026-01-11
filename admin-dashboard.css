@@ -12,6 +12,8 @@ body {
 	grid-template-areas: 
 	"sidebar header"
 	"sidebar main";
+	grid-template-columns: 280px 1fr;
+	grid-template-rows: 160px 1fr;
 	height: 100vh;
 }
 
@@ -21,37 +23,11 @@ main {
 	grid-area: main; 
 	grid-template-columns: 2fr 1fr;
 	gap: 20px;
-	/* padding-top: 30px; */
-	align-items: start;
-	margin-top: -94px;
 }
 
 main article,
 main aside {
 	margin-top: 20px;
-}
-
-aside {
-	display: grid;
-	align-items: center;
-	grid-template-rows: repeat(auto-fit, 1fr);
-	gap: 10px;
-}
-
-aside #upper-section,
-aside #bottom-section {
-	padding: 15px;
-	width: 420px;
-	border-radius: 22px;
-	background-color: white;
-}
-
-aside div div {
-	margin-left: 20px;
-}
-
-aside div p {
-	color: rgb(160, 159, 159);
 }
 
 nav {
@@ -63,92 +39,9 @@ nav {
 nav div {
 	display: flex;
 	align-items: center;
-}
-
-header {
-	grid-area: header; 
-	/* box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1); */
-	height: 200px;
-	padding-bottom: 12px;
-	z-index: 10;
-}
-
-header #upper-section #search-section {
-	display: flex;
-	margin-left: 60px;
-}
-
-header #upper-section #search-section div {
-	height: 40px;
-	width: 900px;
-	border-radius: 20px;
-	background-color: rgb(209, 223, 236);
+	margin-top: 20px;
 	margin-left: 30px;
-}
-
-header #upper-section #profile-section {
-	display: flex;
-	width: 400px;
-	align-items: center;
-	justify-content: center;
-} 
-
-header #upper-section #profile-section img {
-	margin-left: 20px;
-	margin-right: 20px;
-}
-
-header #upper-section {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	margin-top: 10px;
-}
-
-header #bottom-section {
-	display: grid;
-	grid-template-columns: auto auto;
-	align-items: center;
-}
-
-header #bottom-section button {
-	background-color: rgb(46, 150, 225);
-	border: none;
-	color: white;
-	padding: 15px 30px;
-	border-radius: 30px;
-	margin-right: 10px;
-	font-weight: bold;
-}
-
-header #bottom-section #left-section {
-	display: grid;
-	grid-template-columns: 150px 800px;
-	align-items: center;
-	margin-left: 60px;
-}
-
-header #bottom-section #left-section div {
-	margin-left: -50px;
-}
-
-header #bottom-section #left-section div h3 {
-	margin-bottom: 6px;
-}
-
-article {
-	margin-left: 20px;
-}
-
-article div{
-	display: grid;
-	gap: 15px;
-	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-}
-
-article h2 {
-	margin-top: -20px;
-	margin-bottom: 20px;
+	margin-bottom: 50px;
 }
 
 nav ul {
@@ -173,10 +66,123 @@ nav ul {
 	margin-left: 38px;
 }
 
-nav div {
-	margin-top: 20px;
+header {
+	grid-area: header; 
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+	padding-bottom: 12px;
+	z-index: 10;
+}
+
+header #upper-section {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	margin-top: 10px;
+}
+
+header #upper-section #search-section {
+	display: flex;
+	margin-left: 60px;
+	flex: 1;
+}
+
+header #upper-section #search-section input {
+	height: 40px;
+	border: none;
+	flex: 1;
+	border-radius: 20px;
+	background-color: rgb(209, 223, 236);
 	margin-left: 30px;
-	margin-bottom: 50px;
+}
+
+header #upper-section #profile-section {
+	display: flex;
+	align-items: center;
+	justify-content: end;
+	margin-right: 50px;
+	flex: 1;
+} 
+
+header #upper-section #profile-section img {
+	margin-left: 20px;
+	margin-right: 20px;
+}
+
+header #bottom-section {
+	display: grid;
+	grid-template-columns: auto auto;
+	align-items: center;
+	justify-content: space-between;
+	flex: 1;
+}
+
+header #bottom-section button {
+	background-color: rgb(46, 150, 225);
+	border: none;
+	color: white;
+	padding: 15px 30px;
+	border-radius: 30px;
+	margin-right: 10px;
+	font-weight: bold;
+}
+
+header #bottom-section #left-section {
+	display: grid;
+	grid-template-columns: 150px auto;
+	align-items: center;
+	margin-left: 60px;
+	flex: 1;
+}
+
+header #bottom-section #right-section {
+	margin-right: 30px;
+	flex: 1
+}
+
+header #bottom-section #left-section div {
+	margin-left: -50px;
+}
+
+header #bottom-section #left-section div h3 {
+	margin-bottom: 6px;
+}
+
+article {
+	margin-left: 20px;
+}
+
+article div{
+	display: grid;
+	gap: 15px;
+	grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+
+article h2 {
+	margin-top: -20px;
+	margin-bottom: 20px;
+}
+
+aside {
+	display: grid;
+	align-items: center;
+	gap: 10px;
+}
+
+aside #upper-section,
+aside #bottom-section {
+	padding: 15px;
+	width: 420px;
+	border-radius: 22px;
+	background-color: white;
+}
+
+aside div div {
+	margin-left: 20px;
+}
+
+aside div p {
+	color: rgb(160, 159, 159);
 }
 
 .card p {
@@ -192,7 +198,7 @@ nav div {
 
 .card {
 	background-color: white;
-	height: 250px;
+	height: auto;
 	border-radius: 8px;
 	border-left: 8px solid rgb(255, 187, 0);
 	display: flex;
